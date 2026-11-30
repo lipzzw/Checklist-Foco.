@@ -1,0 +1,200 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f6f5f0;
+  color: #181816;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 96px 20px 60px;
+}
+
+.wrapper {
+  width: 100%;
+  max-width: 540px;
+}
+
+/* Cabeçalho */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-square {
+  width: 10px;
+  height: 10px;
+  background-color: #181816;
+  display: inline-block;
+}
+
+.brand-name {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 16px;
+  font-weight: 500;
+  color: #181816;
+  letter-spacing: -0.02em;
+}
+
+.badge-active {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  padding: 8px 16px;
+  background-color: #181816;
+  color: #ffffff;
+}
+
+/* Seção Título + Contador */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 16px;
+}
+
+.section-header h1 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #181816;
+  letter-spacing: -0.02em;
+}
+
+.counter {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  color: #7c7a72;
+}
+
+/* Input + Botão Adicionar */
+.input-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.input-row input {
+  flex: 1;
+  height: 42px;
+  padding: 0 14px;
+  background-color: #ffffff;
+  border: 1px solid #e2e0d8;
+  border-radius: 0;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  color: #181816;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.input-row input::placeholder {
+  color: #9b9990;
+}
+
+.input-row input:focus {
+  border-color: #181816;
+}
+
+.btn-add {
+  height: 42px;
+  padding: 0 20px;
+  background-color: #181816;
+  color: #ffffff;
+  border: none;
+  border-radius: 0;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn-add:hover {
+  opacity: 0.88;
+}
+
+/* Caixa tracejada quando vazio */
+.empty-box {
+  border: 1px dashed #dcd9cf;
+  padding: 44px 20px;
+  text-align: center;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12.5px;
+  color: #8c8a82;
+}
+
+/* Lista de tarefas em linhas horizontais */
+.task-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 4px;
+  border-bottom: 1px solid #e6e4dc;
+}
+
+.task-item:first-child {
+  border-top: 1px solid #e6e4dc;
+}
+
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  flex: 1;
+}
+
+.task-left input[type='checkbox'] {
+  width: 15px;
+  height: 15px;
+  accent-color: #181816;
+  cursor: pointer;
+}
+
+.task-text {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  color: #181816;
+}
+
+.task-text.done {
+  text-decoration: line-through;
+  color: #9b9990;
+}
+
+.btn-delete {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 16px;
+  line-height: 1;
+  background: transparent;
+  border: none;
+  color: #8c8a82;
+  padding: 4px 8px;
+  cursor: pointer;
+  transition: color 0.15s;
+}
+
+.btn-delete:hover {
+  color: #181816;
+}
